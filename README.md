@@ -1,4 +1,4 @@
-# 🌍 Earthquake Visualizer
+# 🌍 Earthquake Visualizer link : https://my-app-mu-ebon.vercel.app/
 
 An interactive web application that visualizes **real-time earthquake data** from the [USGS Earthquake API](https://earthquake.usgs.gov/).  
 Built with **React** and **Leaflet.js**, it allows users to explore, filter, and analyze earthquake activity across the globe.
